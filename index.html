@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tanaya's Blog</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">Tanaya's Blog</div>
+        <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Welcome to My Blog</h1>
+        <p>Stories, experiences, and lessons from my journey.</p>
+    </section>
+
+    <!-- Blog Posts -->
+    <section class="featured-posts">
+        <h2>Featured Posts</h2>
+        <div class="blog-grid">
+            <div class="blog-card fade-in">
+                <img src="photo2.png.png" alt="MIT Aid Project">
+                <h3>MIT Aid: Healthcare for MIT Students</h3>
+                <p>A project close to my heart, built to help students access medical care easily.</p>
+                <a href="MIT-AID.html">Read More</a>
+            </div>
+
+            <div class="blog-card fade-in">
+                
+                <h3>Balancing Classes, Projects & Blogging</h3>
+                <p>How I manage academics, projects, blogging, and household chores while living independently.</p>
+                <img src="photo3.png.jpeg" alt="Study Table">
+                <a href="life.html">Read More</a>
+
+            </div>
+
+            <div class="blog-card fade-in">
+                <img src="photo1.png.jpg" alt="Balancing Life">
+                <h3>Heart vs Mind: Lessons Learned</h3>
+                <p>Finding balance between emotions and logic in friendships, life, and decisions.</p>
+                <a href="heart.html">Read More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Tanaya's Blog. All rights reserved.</p>
+    </footer>
+
+    <script>
+        // Scroll animation
+        const cards = document.querySelectorAll('.fade-in');
+        window.addEventListener('scroll', () => {
+            cards.forEach(card => {
+                const rect = card.getBoundingClientRect();
+                if (rect.top < window.innerHeight - 50) {
+                    card.classList.add('show');
+                }
+            });
+        });
+    </script>
+
+</body>
+</html>
